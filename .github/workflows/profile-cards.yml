@@ -12,7 +12,7 @@ permissions:
   contents: write
 
 jobs:
-    summary-cards:
+  summary-cards:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
