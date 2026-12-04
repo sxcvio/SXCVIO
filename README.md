@@ -45,8 +45,6 @@ philosophy: всё, что можно поставить одной команд
 | [`Auto-MTProto`](https://github.com/sxcvio/Auto-MTProto) | Автоматический деплой MTProto-прокси для Telegram |
 | [`Auto-Rustdesk-One-Command`](https://github.com/sxcvio/Auto-Rustdesk-One-Command) | Свой RustDesk-сервер одной командой |
 | [`YandexMusic-StreamDock`](https://github.com/sxcvio/YandexMusic-StreamDock) | Плагин Яндекс Музыки для fifine Control Deck / StreamDock |
-| [`ym-presence`](https://github.com/sxcvio/ym-presence) | Статус Яндекс Музыки в профиле |
-| [`vpn-vezdehod-styler`](https://github.com/sxcvio/vpn-vezdehod-styler) | Стилизация для VPN-вездехода |
 
 ### `> stats`
 
