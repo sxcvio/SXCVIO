@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=900&color=C9D1D9&center=true&vCenter=true&width=560&lines=%24+whoami+%E2%86%92+sxcvio;Shell+%C2%B7+Python+%C2%B7+JavaScript+%C2%B7+Docker;VPN%2C+%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F+%D0%B8+%D1%81%D0%BA%D1%80%D0%B8%D0%BF%D1%82%D1%8B+%D0%B2+%D0%BE%D0%B4%D0%BD%D1%83+%D0%BA%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D1%83" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=900&color=C9D1D9&center=true&vCenter=true&width=640&lines=%24+whoami+%E2%86%92+sxcvio;Shell+%C2%B7+Python+%C2%B7+JavaScript+%C2%B7+Docker;VPN%2C+%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F+%D0%B8+%D1%81%D0%BA%D1%80%D0%B8%D0%BF%D1%82%D1%8B+%D0%B2+%D0%BE%D0%B4%D0%BD%D1%83+%D0%BA%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D1%83" alt="Typing SVG" />
   </a>
 </p>
 
@@ -39,21 +39,6 @@ philosophy: всё, что можно поставить одной команд
 
 ### `> featured`
 
-<p align="center">
-  <a href="https://github.com/sxcvio/awg-installer-">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sxcvio&repo=awg-installer-&bg_color=0d1117&title_color=c9d1d9&text_color=8b949e&icon_color=c9d1d9&border_color=30363d" alt="awg-installer-" />
-  </a>
-  <a href="https://github.com/sxcvio/Auto-MTProto">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sxcvio&repo=Auto-MTProto&bg_color=0d1117&title_color=c9d1d9&text_color=8b949e&icon_color=c9d1d9&border_color=30363d" alt="Auto-MTProto" />
-  </a>
-  <a href="https://github.com/sxcvio/YandexMusic-StreamDock">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sxcvio&repo=YandexMusic-StreamDock&bg_color=0d1117&title_color=c9d1d9&text_color=8b949e&icon_color=c9d1d9&border_color=30363d" alt="YandexMusic-StreamDock" />
-  </a>
-  <a href="https://github.com/sxcvio/Auto-Rustdesk-One-Command">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sxcvio&repo=Auto-Rustdesk-One-Command&bg_color=0d1117&title_color=c9d1d9&text_color=8b949e&icon_color=c9d1d9&border_color=30363d" alt="Auto-Rustdesk-One-Command" />
-  </a>
-</p>
-
 | Проект | Что делает |
 | --- | --- |
 | [`awg-installer-`](https://github.com/sxcvio/awg-installer-) | Установка AmneziaWG на сервер одной командой |
@@ -66,8 +51,12 @@ philosophy: всё, что можно поставить одной команд
 ### `> stats`
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sxcvio&show_icons=true&include_all_commits=true&count_private=true&hide_border=false&bg_color=0d1117&title_color=c9d1d9&text_color=8b949e&icon_color=c9d1d9&border_color=30363d" alt="stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sxcvio&layout=compact&langs_count=6&bg_color=0d1117&title_color=c9d1d9&text_color=8b949e&border_color=30363d" alt="top langs" />
+  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="profile details" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./profile-summary-card-output/github_dark/3-stats.svg" alt="stats" height="180" />
+  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="most commit language" height="180" />
 </p>
 
 <p align="center">
@@ -75,7 +64,7 @@ philosophy: всё, что можно поставить одной команд
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sxcvio&bg_color=0d1117&color=8b949e&line=c9d1d9&point=ffffff&area=true&area_color=30363d&hide_border=false&border_color=30363d" alt="activity graph" />
+  <img width="100%" src="https://raw.githubusercontent.com/sxcvio/SXCVIO/output/snake-dark.svg" alt="contribution snake" />
 </p>
 
 ---
